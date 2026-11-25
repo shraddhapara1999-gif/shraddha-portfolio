@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shraddha Parashar · HR & Organisation Strategy</title>
+<meta name="description" content="Portfolio of Shraddha Parashar — HR & Organisation Strategy, HR Business Partnering, People Analytics and Founder's Office work." />
+<meta property="og:title" content="Shraddha Parashar · HR & Organisation Strategy" />
+<meta property="og:description" content="Understand the business. Connect the people. Improve the process. Create meaningful impact." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌷</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@400;500;600;700&family=Gochi+Hand&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #fdf6e3;
+    --paper: #fffdfb;
+    --ink: #452c24;
+    --ink-soft: #7a5a4f;
+    --accent: #cf6a7d;
+    --sparkle: #7b5aa6;
+    --pink: #fbd5dc;
+    --pink-tape: #fde2e6;
+    --lav: #eddafd;
+    --lav-soft: #f1e4fd;
+    --yellow: #fdeeae;
+    --green: #cdefcd;
+    --shadow: 0 18px 40px -18px rgba(120, 80, 50, .28), 0 2px 6px rgba(120, 80, 50, .06);
+    --radius: 24px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Quicksand", system-ui, sans-serif; font-size: 16px; line-height: 1.6;
+    min-height: 100vh; display: flex; flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3 { font-family: "Fredoka", "Quicksand", sans-serif; margin: 0; line-height: 1.15; }
+  :focus-visible { outline: 3px solid var(--sparkle); outline-offset: 3px; border-radius: 10px; }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky; top: 0; z-index: 20; background: rgba(253, 246, 227, .92);
+    backdrop-filter: blur(8px); border-bottom: 1px solid rgba(69, 44, 36, .07);
+  }
+  .bar { max-width: 960px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .logo { font-family: "Gochi Hand", cursive; font-size: 1.45rem; color: var(--accent); letter-spacing: .3px; }
+  nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; }
+  nav a {
+    display: block; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 500;
+    color: var(--ink-soft); transition: background .2s, color .2s, transform .2s;
+  }
+  nav a:hover { background: rgba(251, 213, 220, .5); color: var(--ink); }
+  nav a.active { background: var(--pink); color: var(--ink); box-shadow: 0 2px 0 rgba(207, 106, 125, .15); }
+  .menu-btn { display: none; background: var(--pink); border: 0; border-radius: 12px; width: 42px; height: 42px; cursor: pointer; color: var(--ink); }
+  .menu-btn svg { display: block; margin: auto; }
+
+  /* ---------- Page card ---------- */
+  main { flex: 1; width: 100%; max-width: 960px; margin: 0 auto; padding: 48px 24px 24px; }
+  .sheet {
+    position: relative; max-width: 800px; margin: 0 auto; background: var(--paper);
+    border-radius: var(--radius); box-shadow: var(--shadow); padding: 48px 46px 46px;
+    animation: rise .45s cubic-bezier(.2, .8, .2, 1);
+  }
+  .sheet::before { /* washi tape */
+    content: ""; position: absolute; top: -10px; left: 50%; width: 108px; height: 26px;
+    transform: translateX(-50%) rotate(1.5deg); background: var(--pink-tape); border-radius: 8px; opacity: .95;
+  }
+  .sparkle { position: absolute; top: 70px; right: 40px; width: 48px; height: 48px; color: var(--sparkle); animation: twinkle 3.5s ease-in-out infinite; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  @keyframes twinkle { 0%, 100% { transform: rotate(0) scale(1); } 50% { transform: rotate(8deg) scale(1.08); } }
+
+  .back { display: inline-flex; align-items: center; gap: 6px; background: var(--yellow); padding: 4px 12px; border-radius: 999px; font-size: .82rem; font-weight: 600; transition: transform .2s; }
+  .back:hover { transform: translateX(-3px); }
+  .page-title { font-size: clamp(2rem, 5vw, 2.6rem); font-weight: 700; margin: 18px 60px 10px 0; }
+  .lede { color: var(--ink-soft); margin: 0 0 34px; }
+
+  /* ---------- Sticky cards ---------- */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 12px; }
+  .note {
+    position: relative; display: flex; flex-direction: column; border-radius: 20px; padding: 24px 20px 18px;
+    box-shadow: var(--shadow); transition: transform .25s, box-shadow .25s; background: #fff;
+  }
+  .note:nth-child(odd) { transform: rotate(-.6deg); }
+  .note:nth-child(even) { transform: rotate(.7deg); }
+  .note:hover { transform: rotate(0) translateY(-4px); box-shadow: 0 24px 46px -18px rgba(120, 80, 50, .38); }
+  .note.tape::before {
+    content: ""; position: absolute; top: -7px; left: 50%; width: 40px; height: 14px; transform: translateX(-50%) rotate(-2deg);
+    background: var(--pink); border-radius: 5px; opacity: .9;
+  }
+  .note.tape.left::before { left: 48px; width: 50px; background: var(--yellow); }
+  .note-head { display: flex; align-items: flex-start; gap: 12px; }
+  .doc-ico { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--green); display: grid; place-items: center; color: #3c6b3c; }
+  .note h3 { font-size: 1.05rem; font-weight: 600; padding-top: 3px; }
+  .meta { font-size: .78rem; color: var(--ink-soft); margin: 10px 0 0; }
+  .note .go { margin-top: auto; padding-top: 34px; font-size: .8rem; font-weight: 600; color: var(--accent); display: inline-flex; align-items: center; gap: 4px; }
+  .note.disabled .go { color: #b8a59e; }
+  .note.disabled { cursor: default; }
+
+  .feature { background: var(--lav); padding: 26px 24px; border-radius: 22px; }
+  .feature h3 { font-size: 1.25rem; margin-right: 50px; }
+  .feature p { color: var(--ink-soft); margin: 8px 50px 14px 0; font-size: .95rem; }
+  .feature .go { padding-top: 0; }
+  .arrow-btn { position: absolute; top: 20px; right: 20px; width: 34px; height: 34px; border-radius: 50%; background: #fff; display: grid; place-items: center; color: var(--sparkle); box-shadow: 0 3px 8px rgba(0,0,0,.06); transition: transform .2s; }
+  .note:hover .arrow-btn { transform: rotate(45deg); }
+  .stack { display: grid; gap: 18px; }
+
+  /* ---------- Workflow diagram ---------- */
+  .flow-card:hover { transform: rotate(-.6deg); }
+  .flow-badge { position: absolute; top: 20px; right: 20px; background: #fff; color: var(--sparkle); font-size: .72rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; box-shadow: 0 3px 8px rgba(0,0,0,.06); }
+  .flow { list-style: none; margin: 18px 0 16px; padding: 18px 8px 14px; display: grid; grid-template-columns: repeat(6, 1fr); background: rgba(255,255,255,.55); border-radius: 18px; }
+  .step { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 4px; animation: pop .5s cubic-bezier(.2,.9,.3,1.3) both; animation-delay: var(--d); }
+  .step:not(:last-child)::after { /* dotted connector */
+    content: ""; position: absolute; top: 23px; left: calc(50% + 28px); right: calc(-50% + 28px);
+    border-top: 3px dotted rgba(123, 90, 166, .45);
+  }
+  .bubble { position: relative; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; font-size: 1.35rem; box-shadow: 0 6px 14px -6px rgba(120,80,50,.35); }
+  .num { position: absolute; top: -4px; right: -6px; width: 18px; height: 18px; border-radius: 50%; background: var(--accent); color: #fff; font-size: .65rem; font-weight: 700; display: grid; place-items: center; }
+  .step strong { margin-top: 8px; font-family: "Fredoka"; font-weight: 600; font-size: .78rem; line-height: 1.2; }
+  .step .does { font-size: .7rem; color: var(--ink-soft); line-height: 1.3; }
+  .flow-foot { color: var(--ink-soft) !important; font-weight: 500 !important; font-size: .75rem !important; }
+  @keyframes pop { from { opacity: 0; transform: scale(.6) translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (max-width: 760px) {
+    .flow { grid-template-columns: 1fr; gap: 14px; padding: 16px; }
+    .step { flex-direction: row; text-align: left; gap: 12px; padding: 0; }
+    .step strong { margin-top: 0; font-size: .9rem; }
+    .step .does { margin-left: auto; font-size: .78rem; }
+    .step:not(:last-child)::after { top: 50px; left: 23px; right: auto; height: 14px; border-top: 0; border-left: 3px dotted rgba(123, 90, 166, .45); }
+    .flow-badge { position: static; display: inline-block; margin-bottom: 10px; }
+    .flow-card h3, .flow-card p { margin-right: 0; }
+  }
+
+  /* ---------- About ---------- */
+  .headline { font-family: "Quicksand"; font-weight: 500; font-size: clamp(1.25rem, 2.8vw, 1.5rem); line-height: 1.5; margin: 0 0 26px; }
+  .prose p { color: var(--ink-soft); margin: 0 0 22px; font-size: .97rem; }
+  .callout { background: var(--lav-soft); color: #6a4a92; font-weight: 600; border-radius: 20px; padding: 20px 22px; box-shadow: var(--shadow); margin: 30px 0 34px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .chip { font-size: .78rem; font-weight: 700; padding: 6px 12px; border-radius: 10px; box-shadow: 0 3px 0 rgba(69, 44, 36, .07); }
+  .chip:nth-child(3n) { transform: rotate(-1.5deg); }
+  .chip:nth-child(3n+1) { transform: rotate(1deg); }
+  .c-pink { background: var(--pink); color: #a3485a; }
+  .c-green { background: var(--green); color: #376637; }
+  .c-lav { background: var(--lav); color: #6a4a92; }
+  .c-yellow { background: var(--yellow); color: #80661a; }
+
+  /* ---------- Contact ---------- */
+  .contact { display: flex; flex-direction: row; align-items: center; gap: 12px; padding: 22px 18px; }
+  .contact .ico { color: var(--accent); flex: none; }
+  .contact strong { font-family: "Fredoka"; font-weight: 600; font-size: 1.05rem; display: block; }
+  .contact span { font-size: .8rem; color: var(--ink-soft); }
+  .contact .tail { margin-left: auto; color: var(--ink-soft); }
+  .copy-toast { font-size: .72rem; font-weight: 700; color: #376637; margin-left: auto; opacity: 0; transition: opacity .2s; }
+  .copy-toast.show { opacity: 1; }
+
+  /* ---------- Home ---------- */
+  .hero-hi { font-family: "Gochi Hand", cursive; color: var(--accent); font-size: 1.4rem; margin: 0 0 4px; }
+  .home-title { font-size: clamp(2.2rem, 6vw, 3.2rem); font-weight: 700; margin: 0 60px 14px 0; }
+  .home-title .hl { background: linear-gradient(transparent 62%, var(--yellow) 62%); padding: 0 4px; }
+  .home-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 34px; }
+  .tile { min-height: 150px; }
+  .tile .emoji { font-size: 1.7rem; line-height: 1; }
+  .tile h3 { margin-top: 12px; font-size: 1.1rem; }
+  .tile p { margin: 6px 0 0; font-size: .82rem; color: var(--ink-soft); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: .9rem; transition: transform .2s, box-shadow .2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 18px -8px rgba(207, 106, 125, .8); }
+  .btn-ghost { background: var(--pink); color: var(--ink); }
+
+  .empty { text-align: center; padding: 40px 20px; background: var(--yellow); border-radius: 20px; transform: rotate(-.5deg); box-shadow: var(--shadow); }
+  .empty .big { font-size: 2.4rem; }
+  .empty h3 { margin: 8px 0 6px; }
+  .empty p { margin: 0; color: var(--ink-soft); font-size: .92rem; }
+
+  footer { text-align: center; padding: 40px 20px 34px; font-family: "Gochi Hand", cursive; font-size: 1.05rem; color: var(--ink-soft); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 760px) {
+    .menu-btn { display: block; }
+    nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid rgba(69,44,36,.08); display: none; padding: 8px 20px 16px; }
+    nav.open { display: block; }
+    nav ul { flex-direction: column; gap: 4px; }
+    nav a { padding: 10px 14px; font-size: 1rem; }
+    main { padding-top: 32px; }
+    .sheet { padding: 40px 22px 28px; }
+    .sparkle { top: 54px; right: 20px; width: 36px; height: 36px; }
+    .grid, .home-grid { grid-template-columns: 1fr; }
+  }
+  @media (min-width: 761px) and (max-width: 900px) { .home-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a href="#/" class="logo" aria-label="Home">Shraddha Parashar</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#/about">About</a></li>
+        <li><a href="#/work">Work</a></li>
+        <li><a href="#/systems">Systems</a></li>
+        <li><a href="#/creative">Creative</a></li>
+        <li><a href="#/decks">Decks</a></li>
+        <li><a href="#/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer>© <span id="year">2026</span> Shraddha Parashar · made with curiosity &amp; snacks ✿</footer>
+
+<script>
+/* =====================================================================
+   ✏️  EDIT YOUR CONTENT HERE
+   Every link lives in this one object. Paste a URL between the quotes.
+   Leave a url as "" and that card shows "Link coming soon" instead of
+   a broken link. For decks, you can either paste a Google Drive /
+   OneDrive share link, or drop the file into a "decks" folder next to
+   this index.html and write e.g. "decks/tiffinbox.pdf".
+   ===================================================================== */
+const SITE = {
+  name: "Shraddha Parashar",
+  linkedin: "https://www.linkedin.com/in/shraddhaparashar05",
+  linkedinHandle: "shraddhaparashar05",
+  phone: "+91 73896 84851",
+
+  work: [
+    { title: "Scrapify Buddy",
+      text: "Turned an idea into an actual living app, no big deal. A hands-on product experiment from first thought to working prototype.",
+      linkText: "Visit Scrapify Buddy",
+      url: "https://scrapify-buddy.lovable.app/" },
+    { title: "Bloomie 🌸",
+      text: "A gentle mental-wellness companion: daily mood check-ins, guided meditation and breathing, a private journal, reminders, progress reports and an AI chat buddy.",
+      linkText: "Visit Bloomie",
+      url: "https://www.bloomie.world/" }
+  ],
+
+  systems: [
+    { title: "Make.com Workflow",
+      text: "A Make.com workflow that connects tools, removes manual steps, and quietly keeps things moving.",
+      tagline: "Google Sheets · HTTP · Text parser · Make AI Toolkit · Gmail",
+      // Drawn as a diagram on the site (the Make.com editor link needs a login)
+      flow: [
+        { icon: "📄", name: "Google Sheets", does: "Watch new rows", bg: "var(--green)" },
+        { icon: "🌐", name: "HTTP", does: "Make a request", bg: "#d6e6fb" },
+        { icon: "🔤", name: "Text parser", does: "HTML to text", bg: "#fbd9cc" },
+        { icon: "🤖", name: "Make AI Toolkit", does: "Summarize text", bg: "var(--lav)" },
+        { icon: "📊", name: "Google Sheets", does: "Add a row", bg: "var(--green)" },
+        { icon: "✉️", name: "Email", does: "Send an email", bg: "var(--pink)" }
+      ],
+      url: "" }
+  ],
+
+  // Add creative pieces like: { title: "Poster series", meta: "Design · Canva", url: "" }
+  creative: [],
+
+  decks: [
+    { title: "TiffinBox Marketing",                    meta: "Marketing deck · PowerPoint",   url: "https://drive.google.com/file/d/1ESZk0FPNc3cc9IdIstzz85M765Fwhqk6/view" },
+    { title: "Tinder Case Competition",                meta: "Case competition deck · PDF",   url: "https://drive.google.com/file/d/1svdvDtbyHYV2dSEhV7IWB7cE-g-SLPG0/view" },
+    { title: "WOW Momos Final Deck",                   meta: "Project deck · PDF",            url: "https://drive.google.com/file/d/1uk43oJOYVA5QUO7qg662GeCVv3nn88kG/view" },
+    { title: "Maple Tree",                             meta: "Project document · Word",       url: "https://drive.google.com/file/d/1gjMJ6c0mPVMJhlzKq_QAd9ImzCU2FXED/view" },
+    { title: "Group 32 — GTM",                         meta: "Go-to-market deck · PDF",       url: "https://drive.google.com/file/d/1lAkqP3hbwEnWZdD1PSkzfOB942N7GcJ2/view" },
+    { title: "Kuch toh log kahenge — FOCOS",           meta: "Project deck · PDF",            url: "https://drive.google.com/file/d/1yHHigXQVvelYFMLQPJsTF9-pxDSFRk1l/view" },
+    { title: "GTM Strategy — Socks",                   meta: "Go-to-market strategy · PDF",   url: "https://drive.google.com/file/d/16HLl5gAgCjJoUlEyUrQJ7nH6VG1wht1E/view" },
+    { title: "AROMIX Automotive Luxury",               meta: "Automotive project deck · PDF", url: "https://drive.google.com/file/d/1Yvm0y5lurRnoEh32bXk9Y3SyFtq7VtIo/view" },
+    { title: "Perfora — Doubling Website Revenue",     meta: "Growth strategy deck · PDF",    url: "https://drive.google.com/file/d/1iiUrFnwXcNO3aO6aWKMGaXIG9ZHSCLWr/view" },
+    { title: "Nykaa Cosmetics Industry Analysis",      meta: "Industry analysis · PDF",       url: "https://drive.google.com/file/d/1hHcT_KEUCBHwCOYN2Ise5pwckQz9mlsP/view" },
+    { title: "Nykaa Cosmetics Firm Analysis",          meta: "Company analysis · PDF",        url: "https://drive.google.com/file/d/1R364TbVv9xpgfGIN1R8iHLz1cVV7h0iC/view" }
+  ]
+};
+/* ===================================================================== */
+
+const I = {
+  arrow: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>',
+  arrowLg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>',
+  back: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>',
+  doc: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>',
+  sparkle: '<svg class="sparkle" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M26 6c1.5 8 4.5 11 13 13-8.5 2-11.5 5-13 13-1.5-8-4.5-11-13-13 8.5-2 11.5-5 13-13Z"/><path d="M41 4v6M38 7h6M8 30v6M5 33h6"/></svg>',
+  linkedin: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>',
+  phone: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>',
+  copy: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>'
+};
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const linkAttrs = url => url ? `href="${esc(url)}" target="_blank" rel="noopener"` : `aria-disabled="true"`;
+
+function sheet(title, lede, body, { back = true } = {}) {
+  return `<article class="sheet">
+    ${I.sparkle}
+    ${back ? `<a href="#/" class="back">${I.back} Home</a>` : ""}
+    <h1 class="page-title">${title}</h1>
+    <p class="lede">${lede}</p>
+    ${body}
+  </article>`;
+}
+
+function flowCard(item) {
+  return `<div class="note feature tape left flow-card">
+    <span class="flow-badge">⚙️ Make.com</span>
+    <h3>${esc(item.title)}</h3>
+    <p>${esc(item.text)}</p>
+    <ol class="flow" aria-label="Workflow steps">
+      ${item.flow.map((s, i) => `<li class="step" style="--d:${i * 90}ms">
+        <span class="bubble" style="background:${s.bg}">${s.icon}<span class="num">${i + 1}</span></span>
+        <strong>${esc(s.name)}</strong><span class="does">${esc(s.does)}</span>
+      </li>`).join("")}
+    </ol>
+    <span class="go flow-foot">${esc(item.tagline)}</span>
+  </div>`;
+}
+
+function featureCard(item) {
+  if (item.flow) return flowCard(item);
+  const tag = item.url ? "a" : "div";
+  return `<${tag} class="note feature tape left ${item.url ? "" : "disabled"}" ${linkAttrs(item.url)}>
+    <span class="arrow-btn">${I.arrowLg}</span>
+    <h3>${esc(item.title)}</h3>
+    <p>${esc(item.text)}</p>
+    <span class="go">${item.url ? esc(item.linkText) + " " + I.arrow : "Link coming soon ✿"}</span>
+  </${tag}>`;
+}
+
+function docCard(item) {
+  const tag = item.url ? "a" : "div";
+  return `<${tag} class="note tape ${item.url ? "" : "disabled"}" ${linkAttrs(item.url)}>
+    <div class="note-head"><span class="doc-ico">${I.doc}</span><h3>${esc(item.title)}</h3></div>
+    <p class="meta">${esc(item.meta)}</p>
+    <span class="go">${item.url ? "View " + I.arrow : "Coming soon"}</span>
+  </${tag}>`;
+}
+
+const ROUTES = {
+  "/": {
+    title: "Home",
+    render: () => `<article class="sheet">
+      ${I.sparkle}
+      <p class="hero-hi">hi there, I'm</p>
+      <h1 class="home-title">Shraddha 🌷<br><span class="hl">HR &amp; Organisation</span> Strategy</h1>
+      <p class="lede" style="max-width:560px">I care about how people, processes and business priorities come together — HR Business Partnering, Talent Management, People Analytics and Founder's Office work.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#/about">Get to know me ${I.arrow}</a>
+        <a class="btn btn-ghost" href="#/contact">Say hi 👋</a>
+      </div>
+      <div class="home-grid">
+        ${[
+          ["/about", "🌷", "About Me", "The person behind the pastel sticky notes.", "var(--pink)"],
+          ["/work", "🛠️", "Stuff I Built", "Curiosity + persistence = an actual app.", "var(--lav)"],
+          ["/systems", "🤖", "Automations", "Robots doing the boring stuff.", "var(--yellow)"],
+          ["/decks", "📚", "Brainy Bits", "Decks, sheets & strategy work.", "var(--green)"],
+          ["/creative", "🎨", "Creative", "The playful side of things.", "var(--lav-soft)"],
+          ["/contact", "👋", "Say Hi", "Talk people, process & good ideas.", "var(--pink-tape)"]
+        ].map(([href, e, t, p, bg]) => `<a class="note tile" href="#${href}" style="background:${bg}">
+            <span class="emoji">${e}</span><h3>${t}</h3><p>${p}</p></a>`).join("")}
+      </div>
+    </article>`
+  },
+
+  "/about": {
+    title: "About",
+    render: () => sheet("About Me 🌷", "A little more about the person behind the pastel sticky notes.", `
+      <p class="headline">HR &amp; Organisation Strategy | HR Business Partnering | People &amp; Business Strategy</p>
+      <div class="prose">
+        <p>I'm an HR and Organisation Strategy professional interested in how people, processes, and business priorities come together to drive organisational performance.</p>
+        <p>My experience spans HR, talent management, operations, and administration, giving me a cross-functional perspective on workforce needs, operational challenges, and business execution. I'm particularly interested in HR Business Partnering, Talent Management, People Analytics, and strategic initiatives within the Founder's Office or Director's Office.</p>
+        <p>I'm continuously building my expertise in HR strategy, organisational effectiveness, and data-driven people decisions, with a focus on translating business challenges into practical, people-centric solutions.</p>
+      </div>
+      <div class="callout">My approach: Understand the business. Connect the people. Improve the process. Create meaningful impact.</div>
+      <h2 style="font-size:1.2rem">Areas of focus</h2>
+      <div class="chips">
+        <span class="chip c-pink">HR Strategy 🎯</span>
+        <span class="chip c-green">HRBP 🤝</span>
+        <span class="chip c-lav">Talent Management 🌱</span>
+        <span class="chip c-yellow">People Analytics 📊</span>
+        <span class="chip c-pink">Operations &amp; Admin 🗂️</span>
+        <span class="chip c-green">Founder's Office &amp; Chief of Staff 🧭</span>
+      </div>`)
+  },
+
+  "/work": {
+    title: "Work",
+    render: () => sheet("Stuff I Built 🛠️💗", "Turns out curiosity plus persistence can become an actual app.",
+      `<div class="stack">${SITE.work.map(featureCard).join("")}</div>`)
+  },
+
+  "/systems": {
+    title: "Systems",
+    render: () => sheet("Things That Now Run Without Me 🤖✨", "Taught the robots to do the boring stuff so I don't have to.",
+      `<div class="stack">${SITE.systems.map(featureCard).join("")}</div>`)
+  },
+
+  "/creative": {
+    title: "Creative",
+    render: () => sheet("Creative Corner 🎨", "Where the pastel brain gets to play.",
+      SITE.creative.length
+        ? `<div class="grid">${SITE.creative.map(docCard).join("")}</div>`
+        : `<div class="empty"><div class="big">🖍️</div><h3>Fresh ideas brewing</h3><p>New creative pieces are on their way — check back soon!</p></div>`)
+  },
+
+  "/decks": {
+    title: "Decks",
+    render: () => sheet("Brainy Bits 📚", "Decks, sheets, strategy work, and one delightfully nerdy detour.",
+      `<div class="grid">${SITE.decks.map(docCard).join("")}</div>`)
+  },
+
+  "/contact": {
+    title: "Contact",
+    render: () => sheet("Say Hi 👋", "Come be friends — or talk people, process, and good ideas.", `
+      <div class="grid">
+        <a class="note contact" style="background:var(--yellow)" href="${esc(SITE.linkedin)}" target="_blank" rel="noopener">
+          <span class="ico">${I.linkedin}</span>
+          <div><strong>LinkedIn</strong><span>${esc(SITE.linkedinHandle)}</span></div>
+          <span class="tail">${I.arrow}</span>
+        </a>
+        <div class="note contact" style="background:var(--green)">
+          <a class="ico" href="tel:${SITE.phone.replace(/\s/g, "")}" aria-label="Call">${I.phone}</a>
+          <a href="tel:${SITE.phone.replace(/\s/g, "")}"><strong>Phone</strong><span>${esc(SITE.phone)}</span></a>
+          <span class="copy-toast" id="toast">Copied!</span>
+          <button class="tail" id="copy" aria-label="Copy phone number" style="background:none;border:0;cursor:pointer;margin-left:8px">${I.copy}</button>
+        </div>
+      </div>`)
+  }
+};
+
+const app = document.getElementById("app");
+const nav = document.getElementById("site-nav");
+const menuBtn = document.querySelector(".menu-btn");
+
+function render() {
+  const path = (location.hash.replace(/^#/, "") || "/").replace(/\/+$/, "") || "/";
+  const route = ROUTES[path];
+  if (!route) {
+    app.innerHTML = sheet("Oops, lost sticky note 🙈", "That page doesn't exist — but the rest of the desk does.",
+      `<a class="btn btn-primary" href="#/">Back home ${I.arrow}</a>`, { back: false });
+    document.title = "Not found · " + SITE.name;
+  } else {
+    app.innerHTML = route.render();
+    document.title = (path === "/" ? "" : route.title + " · ") + SITE.name + " · HR & Organisation Strategy";
+  }
+  document.querySelectorAll("nav a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + path));
+  nav.classList.remove("open");
+  menuBtn.setAttribute("aria-expanded", "false");
+  window.scrollTo({ top: 0 });
+  app.focus({ preventScroll: true });
+
+  const copy = document.getElementById("copy");
+  if (copy) copy.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(SITE.phone); } catch (e) {}
+    const t = document.getElementById("toast");
+    t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 1500);
+  });
+}
+
+menuBtn.addEventListener("click", () => {
+  const open = nav.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", String(open));
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+window.addEventListener("hashchange", render);
+render();
+</script>
+</body>
+</html>
